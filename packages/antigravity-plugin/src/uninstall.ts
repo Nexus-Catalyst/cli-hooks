@@ -1,0 +1,1 @@
+export { uninstall } from './install';

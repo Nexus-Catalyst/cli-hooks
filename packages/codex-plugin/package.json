@@ -1,0 +1,25 @@
+{
+  "name": "@nexus-catalyst/codex-plugin",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "Nexus-Catalyst memory for Codex CLI — AGENTS.md recall rule + streamable-HTTP MCP wiring",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "nc-codex": "./bin/nc-codex"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "rules"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

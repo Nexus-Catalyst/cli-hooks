@@ -1,0 +1,27 @@
+{
+  "name": "@nexus-catalyst/grok-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Nexus-Catalyst memory for Grok (xAI CLI) — AGENTS.md recall rule + stop-hook store",
+  "main": "dist/index.js",
+  "bin": {
+    "nc-grok": "./bin/nc-grok"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "rules"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@nexus-catalyst/nc-plugin-core": "*"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

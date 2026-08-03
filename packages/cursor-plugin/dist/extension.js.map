@@ -1,0 +1,1 @@
+{"version":3,"file":"extension.js","sourceRoot":"","sources":["../src/extension.ts"],"names":[],"mappings":";AAAA;;;;;;;;;;;;;;;;;;;;;;;;;GAyBG;;AAKH,4BAGC;AAED,gCAEC;AAVD,iEAAiE;AACjE,MAAM,MAAM,GAAG,OAAO,CAAC,QAAQ,CAAC,CAAC;AAEjC,SAAgB,QAAQ,CAAC,OAAuC;IAC9D,OAAO,CAAC,GAAG,CAAC,mFAAmF,CAAC,CAAC;IACjG,KAAK,OAAO,CAAC;AACf,CAAC;AAED,SAAgB,UAAU;IACxB,8CAA8C;AAChD,CAAC"}

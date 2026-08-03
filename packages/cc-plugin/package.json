@@ -1,0 +1,32 @@
+{
+  "name": "@nexus-catalyst/cc-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Nexus-Catalyst memory hooks for Claude Code",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "nc-cc": "./bin/nc-cc"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@nexus-catalyst/nc-plugin-core": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+jobs:
+  build:
+    name: Build, typecheck, verify committed bundles
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      - name: Build all packages
+        run: npm run build
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Test
+        run: npm test
+
+      # Supply-chain gate: the committed hook bundles and dist/ output are what
+      # users execute. This fails if they don't byte-match a fresh build of src/ —
+      # so a PR can neither ship a stale bundle nor edit a bundle without the
+      # matching source change.
+      - name: Verify committed build output matches source
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Committed build output is out of sync with src/. Run 'npm run build' and commit the result."
+            git status --porcelain
+            git diff | head -200
+            exit 1
+          fi

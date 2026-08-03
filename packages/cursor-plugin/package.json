@@ -1,0 +1,25 @@
+{
+  "name": "@nexus-catalyst/cursor-plugin",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Nexus-Catalyst memory for Cursor — installs the always-apply MCP memory rule",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "nc-cursor": "./bin/nc-cursor"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "rules"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  }
+}

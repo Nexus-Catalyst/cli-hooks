@@ -1,0 +1,24 @@
+{
+  "name": "@nexus-catalyst/nc-plugin-core",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Shared HTTP SDK for Nexus-Catalyst hook plugins",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "nc-nexus-catalyst",
+  "version": "0.1.0",
+  "description": "Nexus-Catalyst cross-session memory for Antigravity CLI",
+  "author": "Nexus-Catalyst",
+  "homepage": "https://nexus-catalyst.com"
+}

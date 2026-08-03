@@ -1,0 +1,16 @@
+{
+  "nc-nexus-catalyst": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node hooks/user-prompt-submit.js"
+      }
+    ],
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node hooks/stop.js"
+      }
+    ]
+  }
+}

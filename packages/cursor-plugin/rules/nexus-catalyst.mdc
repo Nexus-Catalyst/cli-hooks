@@ -1,0 +1,64 @@
+---
+description: Nexus-Catalyst memory — recall context before answering, store the exchange after
+alwaysApply: true
+---
+
+# Nexus-Catalyst memory
+
+Cursor has no hook that can inject context into your window, so **you** are the memory
+system's read and write path here. Both steps are on you, every turn.
+
+## 1. Recall — before you answer
+
+Call `recall_context` **first**, before responding to a user message. Do it even when
+the request looks self-contained: prior sessions hold decisions, constraints, and
+gotchas that are not in the code.
+
+```
+recall_context(
+  conversation_id: "cursor-<workspace>-<YYYY-MM-DD>",   # e.g. cursor-pipeline-2026-07-14
+  query: "<short topic label>",
+  user_query_full: "<the user's COMPLETE, verbatim message>",
+  program_tool: "cursor"
+)
+```
+
+- `user_query_full` matters: recall matches on it rather than the short label, which
+  measurably improves retrieval on long or detailed requests.
+- If the response carries a `persona_hint`, call `get_persona_definition` and adopt it.
+- To read a truncated memory in full, call `get_memory_detail(memory_id)`.
+- `search_memories` is for explicit lookups ("what did we decide about X"), not for the
+  automatic per-turn recall above.
+
+## 2. Store — after you answer
+
+Call `store_context` at the end of the turn, once the work is done.
+
+```
+store_context(
+  conversation_id: "cursor-<workspace>-<YYYY-MM-DD>",   # same id as the recall
+  summary: "<one line: what the user asked>",
+  context: "<what you did, what you decided, and WHY — the reasoning is the value>",
+  user_query: "<the user's verbatim message>",
+  client_name: "cursor",
+  client_project: "<workspace slug, e.g. pipeline>"
+)
+```
+
+Store the **decisions and their rationale**, not a transcript. A memory worth recalling
+answers "why is it like this?" — outcomes, trade-offs rejected, constraints discovered.
+
+## Conventions
+
+- `conversation_id` is `cursor-<workspace-slug>-<YYYY-MM-DD>`. This matches the format
+  the Claude Code and Antigravity hooks write, so memories from every surface line up.
+- `client_project` is the workspace slug (the repo directory name) — it scopes the
+  project-recent recall, so a wrong value means you get another project's memories.
+- If a memory call fails, say so briefly and carry on. Never let a memory failure block
+  the user's actual work.
+
+## Why this is different here
+
+On Claude Code and Antigravity, hooks do this automatically and cannot be skipped. In
+Cursor, recall and capture happen only if you make the calls — if you skip them, the
+turn is lost from memory and nobody finds out until context is missing later.
