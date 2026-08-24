@@ -50,7 +50,7 @@ nc-cc status      Show installation state and API key status
 | Variable | Required | Default | Description |
 |----------|----------|---------|-------------|
 | `NC_PLUGIN_API_KEY` | Yes | — | Your NC plugin key (`nc_pk_live_...`). Set via `nc-cc set-key`. |
-| `NC_API_BASE_URL` | No | `https://mcp.nexus-catalyst.com` | Override for staging or self-hosted |
+| `NC_API_BASE_URL` | No | `https://mcp.nexus-catalyst.com` | Overrides the NC endpoint. Leave unset. |
 | `NC_MAX_RESULTS` | No | `5` | Max memories injected per turn |
 | `NC_HOOK_DEBUG` | No | — | Set to any value to enable debug logging to `/tmp/nc-hook-debug.log` |
 | `NC_HOOK_DISABLE` | No | — | Set to `1`, `true`, `yes`, or `on` to disable all hooks (no recall, no persona, no store) |
