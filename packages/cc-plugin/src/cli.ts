@@ -39,7 +39,7 @@ function setKeyCommand(): void {
   const key = process.argv[3];
   if (!key) {
     console.error('Usage: nc-cc set-key <your-plugin-key>');
-    console.error('Get your key at: https://app.nexus-catalyst.com/settings/api-keys');
+    console.error('Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys');
     process.exit(1);
   }
 
@@ -125,7 +125,7 @@ Quick start:
 The key is stored in settings.json and scoped to Claude Code — no shell
 export needed. One key works across all NC tool plugins (Cursor, Codex, etc.)
 
-Get your key at: https://app.nexus-catalyst.com/settings/api-keys
+Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys
 
 Optional env (set via nc-cc set-key or directly in settings.json):
   NC_PLUGIN_API_KEY    Your NC plugin key (required for hooks to fire)

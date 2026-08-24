@@ -39,7 +39,7 @@ function setKeyCommand(): void {
   const key = process.argv[3];
   if (!key) {
     console.error('Usage: nc-antigravity set-key <your-plugin-key>');
-    console.error('Get your key at: https://app.nexus-catalyst.com/settings/api-keys');
+    console.error('Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys');
     process.exit(1);
   }
 
@@ -90,6 +90,6 @@ Quick start:
   nc-antigravity install
   nc-antigravity set-key "nc_pk_live_..."
 
-Get your key at: https://app.nexus-catalyst.com/settings/api-keys
+Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys
 `);
 }

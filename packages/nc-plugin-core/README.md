@@ -26,7 +26,7 @@ All plugins share one key, resolved in this order:
 | `NC_PLUGIN_API_KEY` env var | Highest precedence |
 | `~/.nexus-catalyst/config.json` | Written by any plugin's `set-key`; shared across all NC tool plugins |
 
-Get a Plugin API key at [app.nexus-catalyst.com/settings/api-keys](https://app.nexus-catalyst.com/settings/api-keys).
+Get a Plugin API key at [app.nexus-catalyst.com → Account → API Keys](https://app.nexus-catalyst.com/dashboard/account?tab=api-keys).
 
 ## License
 

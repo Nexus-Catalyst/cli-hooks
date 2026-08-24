@@ -254,7 +254,7 @@ var require_config = __commonJS({
           maxResults = String(shared.maxResults);
       }
       if (!apiKey) {
-        throw new Error('NC_PLUGIN_API_KEY is not set.\nRun: nc-cc set-key "nc_pk_live_..."\nGet your key at https://app.nexus-catalyst.com/settings/api-keys');
+        throw new Error('NC_PLUGIN_API_KEY is not set.\nRun: nc-cc set-key "nc_pk_live_..."\nGet your key at https://app.nexus-catalyst.com/dashboard/account?tab=api-keys');
       }
       return {
         apiKey,
@@ -957,7 +957,7 @@ Run 'npm run build' first.`);
   console.log("Next: save your plugin key (one key works for all NC tool plugins):");
   console.log('  nc-cc set-key "nc_pk_live_..."');
   console.log("");
-  console.log("Get your key at: https://app.nexus-catalyst.com/settings/api-keys");
+  console.log("Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys");
 }
 
 // src/uninstall.ts
@@ -1009,7 +1009,7 @@ function setKeyCommand() {
   const key = process.argv[3];
   if (!key) {
     console.error("Usage: nc-cc set-key <your-plugin-key>");
-    console.error("Get your key at: https://app.nexus-catalyst.com/settings/api-keys");
+    console.error("Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys");
     process.exit(1);
   }
   const { writeSharedConfig, getNcConfigPath } = require_dist();
@@ -1083,7 +1083,7 @@ Quick start:
 The key is stored in settings.json and scoped to Claude Code \u2014 no shell
 export needed. One key works across all NC tool plugins (Cursor, Codex, etc.)
 
-Get your key at: https://app.nexus-catalyst.com/settings/api-keys
+Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys
 
 Optional env (set via nc-cc set-key or directly in settings.json):
   NC_PLUGIN_API_KEY    Your NC plugin key (required for hooks to fire)

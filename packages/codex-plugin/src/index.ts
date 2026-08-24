@@ -75,7 +75,7 @@ function printMcpGuidance(): void {
   for (const line of mcpConfigBlock().split('\n')) console.log('    ' + line);
   console.log('');
   console.log(`[nc-codex] then export your plugin key:  export ${BEARER_ENV}=nc_pk_live_...`);
-  console.log('[nc-codex] get a key at https://app.nexus-catalyst.com/settings/api-keys');
+  console.log('[nc-codex] get a key at https://app.nexus-catalyst.com/dashboard/account?tab=api-keys');
 }
 
 /** Install the recall rule into a project's AGENTS.md and print the MCP config to add. */

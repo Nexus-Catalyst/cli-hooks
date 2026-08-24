@@ -15,7 +15,7 @@ Recall is therefore MCP-driven rather than hook-injected. See
 
 - Node.js 18+
 - A Nexus-Catalyst account — [sign up at nexus-catalyst.com](https://nexus-catalyst.com)
-- A Plugin API key from [app.nexus-catalyst.com/settings/api-keys](https://app.nexus-catalyst.com/settings/api-keys)
+- A Plugin API key from [app.nexus-catalyst.com → Account → API Keys](https://app.nexus-catalyst.com/dashboard/account?tab=api-keys)
 - The Nexus-Catalyst MCP server configured in Cursor (see the support doc)
 
 ## Install

@@ -38,7 +38,7 @@ nc-cc status
 
 - Node.js 18+
 - A Nexus-Catalyst account — [sign up at nexus-catalyst.com](https://nexus-catalyst.com)
-- A Plugin API key from [app.nexus-catalyst.com/settings/api-keys](https://app.nexus-catalyst.com/settings/api-keys)
+- A Plugin API key from [app.nexus-catalyst.com → Account → API Keys](https://app.nexus-catalyst.com/dashboard/account?tab=api-keys)
 
 **One key works across all NC tool plugins.** It is resolved from `NC_PLUGIN_API_KEY` or the
 shared `~/.nexus-catalyst/config.json` — set it once and every plugin reads it. Override the

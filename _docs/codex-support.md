@@ -63,7 +63,7 @@ call` and carries on with no memory. Interactive `codex` merely asks, so the omi
 stays invisible until the first scripted run. The key is scoped to this one server.
 
 ```bash
-export NC_PLUGIN_API_KEY=nc_pk_live_...   # get one at app.nexus-catalyst.com/settings/api-keys
+export NC_PLUGIN_API_KEY=nc_pk_live_...   # get one at app.nexus-catalyst.com → Account → API Keys
 ```
 
 Codex's `StreamableHttp` MCP transport (`url` + `bearer_token_env_var`) is a built-in

@@ -151,7 +151,7 @@ var require_config = __commonJS({
           maxResults = String(shared.maxResults);
       }
       if (!apiKey) {
-        throw new Error('NC_PLUGIN_API_KEY is not set.\nRun: nc-cc set-key "nc_pk_live_..."\nGet your key at https://app.nexus-catalyst.com/settings/api-keys');
+        throw new Error('NC_PLUGIN_API_KEY is not set.\nRun: nc-cc set-key "nc_pk_live_..."\nGet your key at https://app.nexus-catalyst.com/dashboard/account?tab=api-keys');
       }
       return {
         apiKey,

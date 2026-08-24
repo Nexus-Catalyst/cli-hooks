@@ -32,5 +32,5 @@ export function install(): void {
   console.log('Next: save your plugin key (one key works for all NC tool plugins):');
   console.log('  nc-cc set-key "nc_pk_live_..."');
   console.log('');
-  console.log('Get your key at: https://app.nexus-catalyst.com/settings/api-keys');
+  console.log('Get your key at: https://app.nexus-catalyst.com/dashboard/account?tab=api-keys');
 }

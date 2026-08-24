@@ -59,7 +59,7 @@ export function loadConfig(): NcConfig {
     throw new Error(
       'NC_PLUGIN_API_KEY is not set.\n' +
       'Run: nc-cc set-key "nc_pk_live_..."\n' +
-      'Get your key at https://app.nexus-catalyst.com/settings/api-keys'
+      'Get your key at https://app.nexus-catalyst.com/dashboard/account?tab=api-keys'
     );
   }
 
