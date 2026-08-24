@@ -38,10 +38,16 @@ nc-codex status
 ## Commands
 
 ```
-nc-codex install     Install the NC AGENTS.md rule + MCP wiring
-nc-codex uninstall   Remove NC entries (nothing else is touched)
-nc-codex status      Show installation state
+nc-codex install       Install the NC AGENTS.md rule + MCP wiring
+nc-codex uninstall     Remove NC entries (nothing else is touched)
+nc-codex status        Show installation state
+nc-codex print-config  Print the [mcp_servers] block for config.toml
 ```
+
+`install` prints an `[mcp_servers.nexus-catalyst]` block to add to `~/.codex/config.toml`.
+Add it verbatim — including `default_tools_approval_mode = "approve"`. Without that key
+Codex defaults to `"prompt"`, and `codex exec` has nobody to prompt, so every memory call
+is auto-denied. Interactive runs still work, which is what makes the omission easy to miss.
 
 ## Configuration
 

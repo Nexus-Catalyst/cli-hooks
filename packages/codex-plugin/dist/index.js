@@ -43,6 +43,13 @@ function mcpConfigBlock() {
         '[mcp_servers.nexus-catalyst]',
         `url = "${MCP_URL}"`,
         `bearer_token_env_var = "${BEARER_ENV}"`,
+        '# Remote server over streamable HTTP — the 10s default can lose a cold start.',
+        'startup_timeout_sec = 20',
+        '# Load-bearing for headless `codex exec`: tool approval defaults to "prompt", and a',
+        '# non-interactive run has nobody to ask, so it auto-DENIES every NC call ("user',
+        '# cancelled MCP tool call"). Interactive `codex` merely prompts, which is why the',
+        '# omission hides until you script it. Scoped to this server only.',
+        'default_tools_approval_mode = "approve"',
     ].join('\n');
 }
 /** Merge the memory rule into a project's AGENTS.md between markers (idempotent). */

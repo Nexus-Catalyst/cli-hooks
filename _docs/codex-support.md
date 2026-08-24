@@ -50,7 +50,17 @@ and export your plugin key:
 [mcp_servers.nexus-catalyst]
 url = "https://mcp.nexus-catalyst.com/mcp"
 bearer_token_env_var = "NC_PLUGIN_API_KEY"
+# Remote server over streamable HTTP — the 10s default can lose a cold start.
+startup_timeout_sec = 20
+# Load-bearing for headless `codex exec` — see below.
+default_tools_approval_mode = "approve"
 ```
+
+`default_tools_approval_mode` is not optional if you ever run Codex non-interactively.
+It defaults to `"prompt"`, and `codex exec` has nobody to prompt, so it auto-**denies**
+every NC tool call — the run reports `recall_context (failed)` / `user cancelled MCP tool
+call` and carries on with no memory. Interactive `codex` merely asks, so the omission
+stays invisible until the first scripted run. The key is scoped to this one server.
 
 ```bash
 export NC_PLUGIN_API_KEY=nc_pk_live_...   # get one at app.nexus-catalyst.com/settings/api-keys
