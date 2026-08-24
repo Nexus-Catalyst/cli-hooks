@@ -18,10 +18,8 @@
     "clean": "rm -rf dist",
     "test": "node --test tests/*.test.mjs"
   },
-  "dependencies": {
-    "@nexus-catalyst/nc-plugin-core": "^0.1.0"
-  },
   "devDependencies": {
+    "@nexus-catalyst/nc-plugin-core": "^0.1.0",
     "@types/node": "^20.0.0",
     "esbuild": "^0.20.0",
     "typescript": "^5.4.0"

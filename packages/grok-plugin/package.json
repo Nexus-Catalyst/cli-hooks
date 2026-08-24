@@ -16,12 +16,10 @@
     "build": "node build.mjs",
     "clean": "rm -rf dist"
   },
-  "dependencies": {
-    "@nexus-catalyst/nc-plugin-core": "^0.1.0"
-  },
   "devDependencies": {
-    "esbuild": "^0.20.0",
+    "@nexus-catalyst/nc-plugin-core": "^0.1.0",
     "@types/node": "^20.0.0",
+    "esbuild": "^0.20.0",
     "typescript": "^5.4.0"
   },
   "publishConfig": {
