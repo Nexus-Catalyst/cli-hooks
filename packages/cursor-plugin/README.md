@@ -9,7 +9,7 @@ Cursor does not expose a per-turn recall hook that can inject context the way Cl
 does, so this plugin installs an **always-apply MCP memory rule** (`rules/nexus-catalyst.mdc`)
 that instructs the model to call NC's `recall_context` / `store_context` MCP tools each turn.
 Recall is therefore MCP-driven rather than hook-injected. See
-[`_docs/cursor-support.md`](https://github.com/Nexus-Catalyst/hooks/blob/master/_docs/cursor-support.md).
+[`_docs/cursor-support.md`](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/_docs/cursor-support.md).
 
 ## Prerequisites
 
@@ -48,6 +48,6 @@ One key works across all NC tool plugins. It is read from `NC_PLUGIN_API_KEY` or
 
 ## License
 
-MIT — see [LICENSE](https://github.com/Nexus-Catalyst/hooks/blob/master/LICENSE). Part of
-the [Nexus-Catalyst/hooks](https://github.com/Nexus-Catalyst/hooks) monorepo. The memory
+MIT — see [LICENSE](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/LICENSE). Part of
+the [Nexus-Catalyst/cli-hooks](https://github.com/Nexus-Catalyst/cli-hooks) monorepo. The memory
 service requires an NC account.

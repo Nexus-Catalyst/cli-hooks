@@ -1,6 +1,6 @@
 {
   "name": "@nexus-catalyst/cc-plugin",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "license": "MIT",
   "description": "Nexus-Catalyst memory hooks for Claude Code",
   "main": "dist/index.js",

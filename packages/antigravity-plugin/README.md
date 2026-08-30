@@ -13,7 +13,7 @@ injects recalled memories directly rather than relying on the model to call MCP 
 | pre-prompt | Before the model sees your prompt | Queries NC and injects an `<nc-context>` block |
 | stop | After each turn completes | Sends the last prompt + response to NC for storage |
 
-See [`_docs/antigravity-support.md`](https://github.com/Nexus-Catalyst/hooks/blob/master/_docs/antigravity-support.md).
+See [`_docs/antigravity-support.md`](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/_docs/antigravity-support.md).
 
 ## Prerequisites
 
@@ -53,6 +53,6 @@ One key works across all NC tool plugins. `set-key` writes it to
 
 ## License
 
-MIT — see [LICENSE](https://github.com/Nexus-Catalyst/hooks/blob/master/LICENSE). Part of
-the [Nexus-Catalyst/hooks](https://github.com/Nexus-Catalyst/hooks) monorepo. The memory
+MIT — see [LICENSE](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/LICENSE). Part of
+the [Nexus-Catalyst/cli-hooks](https://github.com/Nexus-Catalyst/cli-hooks) monorepo. The memory
 service requires an NC account.

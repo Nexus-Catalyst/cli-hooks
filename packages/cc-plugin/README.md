@@ -116,4 +116,4 @@ npm uninstall -g @nexus-catalyst/cc-plugin
 
 ## Source
 
-Part of the [Nexus-Catalyst/hooks](https://github.com/Nexus-Catalyst/hooks) monorepo. The hook scripts are open source (MIT — see [LICENSE](https://github.com/Nexus-Catalyst/hooks/blob/master/LICENSE)). The memory service requires an NC account.
+Part of the [Nexus-Catalyst/cli-hooks](https://github.com/Nexus-Catalyst/cli-hooks) monorepo. The hook scripts are open source (MIT — see [LICENSE](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/LICENSE)). The memory service requires an NC account.

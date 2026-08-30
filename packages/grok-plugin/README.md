@@ -11,7 +11,7 @@ Grok exposes a usable stop hook but no pre-prompt injection hook, so this plugin
    call NC's `recall_context` at the start of a task — recall is MCP-driven.
 2. A **stop hook** that calls `store_context` after each turn completes.
 
-See [`_docs/grok-support.md`](https://github.com/Nexus-Catalyst/hooks/blob/master/_docs/grok-support.md).
+See [`_docs/grok-support.md`](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/_docs/grok-support.md).
 
 ## Prerequisites
 
@@ -49,6 +49,6 @@ One key works across all NC tool plugins. It is read from `NC_PLUGIN_API_KEY` or
 
 ## License
 
-MIT — see [LICENSE](https://github.com/Nexus-Catalyst/hooks/blob/master/LICENSE). Part of
-the [Nexus-Catalyst/hooks](https://github.com/Nexus-Catalyst/hooks) monorepo. The memory
+MIT — see [LICENSE](https://github.com/Nexus-Catalyst/cli-hooks/blob/main/LICENSE). Part of
+the [Nexus-Catalyst/cli-hooks](https://github.com/Nexus-Catalyst/cli-hooks) monorepo. The memory
 service requires an NC account.
